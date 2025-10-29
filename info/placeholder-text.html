@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>プレースホルダーテキストの使い方 - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">プレースホルダーテキストの適切な使い方</h1>
+                <p class="lead">プレースホルダーは、入力欄に何を入力すればよいかのヒントや例を示すための便利な機能です。しかし、使い方を誤ると、ユーザビリティを損なう原因にもなります。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">やってはいけない使い方: ラベルの代用</h3>
+                <p>最もよくある間違いは、<strong>プレースホルダーをラベル（項目名）の代わりとして使うこと</strong>です。これには、多くの問題点があります。</p>
+                <ul>
+                    <li><strong>消えてしまう:</strong> ユーザーが文字を入力し始めると、プレースホルダーは消えてしまいます。ユーザーは、自分が何を入力しているのか、その項目が何だったのかを確認できなくなります。特に、複数の項目があるフォームでは混乱の原因になります。</li>
+                    <li><strong>記憶への負担:</strong> ユーザーは、入力欄が何だったのかを記憶しておく必要があります。これは認知的な負荷を高めます。</li>
+                    <li><strong>アクセシビリティの問題:</strong> 多くのスクリーンリーダーはプレースホルダーをラベルとして読み上げないか、設定によっては無視します。また、薄い灰色のテキストは視力が弱い人にとって読みにくいです。</li>
+                </ul>
+
+                <h3 class="mt-5">効果的な使い方</h3>
+                <p>プレースホルダーの本来の役割は、ラベルを補足することです。</p>
+                <ul>
+                    <li><strong>入力形式の例を示す:</strong> <code>name@example.com</code>（メールアドレス）、<code>2025/10/29</code>（日付）、<code>-（ハイフン）なしで入力</code>（電話番号）のように、具体的なフォーマットの例を示すのに非常に効果的です。</li>
+                    <li><strong>補足的なヒントを与える:</strong> 「8文字以上で入力」のような、必須ではない補足情報を示すのにも使えます。（ただし、必須の要件はラベルの近くに明記する方が良い場合もあります。）</li>
+                </ul>
+
+                <h3 class="mt-5">結論</h3>
+                <p><strong>ラベルは常に表示し、プレースホルダーはあくまで補助的なヒントや入力例として使用する。</strong>これが、使いやすいフォームデザインの鉄則です。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

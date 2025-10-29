@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>インライン検証 - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">インライン検証 (Inline Validation)</h1>
+                <p class="lead">インライン検証とは、ユーザーが入力した直後、またはその項目からフォーカスを外した直後に、入力内容が正しいかどうかをリアルタイムで検証し、フィードバックを返す仕組みです。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">なぜインライン検証が効果的なのか？</h3>
+                <p>従来のフォームでは、ユーザーがすべての項目を入力し、「送信」ボタンを押した後にまとめてエラーが表示されました。これにはいくつかの問題点があります。</p>
+                <ul>
+                    <li>ユーザーは、自分がどこで間違えたのかを探しに戻らなければならない。</li>
+                    <li>すでに入力した内容を記憶しておく必要があり、認知的負荷が高い。</li>
+                    <li>エラーの数が多すぎると、ユーザーは入力を諦めてしまう（離脱率の増加）。</li>
+                </ul>
+                <p>インライン検証はこれらの問題を解決します。</p>
+                <ul>
+                    <li><strong>即時フィードバック:</strong> エラーが発生したその場で修正できるため、ストレスが少ない。</li>
+                    <li><strong>文脈の維持:</strong> ユーザーは「今、入力しているこの項目」に集中したまま、問題を解決できる。</li>
+                    <li><strong>安心感:</strong> 正しく入力できた項目には緑のチェックマークなどを表示することで、ユーザーは安心感を得て、モチベーションを維持できる。</li>
+                </ul>
+
+                <h3 class="mt-5">実装のポイント</h3>
+                <p>ただし、インライン検証を過剰に行うと、逆効果になることもあります。例えば、ユーザーがメールアドレスを「入力している最中」に「不正な形式です」とエラーを出すと、ユーザーを混乱させてしまいます。</p>
+                <p>ベストプラクティスは、<strong>ユーザーがその入力欄からフォーカスを外した（次の項目に移った）タイミング</strong>で検証を実行することです。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

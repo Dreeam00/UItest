@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>システムフォント - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">システムフォントの活用</h1>
+                <p class="lead">システムフォントとは、OS（Operating System）に標準で組み込まれているフォントのことです。Webフォントなどを使わずに、これらのフォントをUIデザインに活用することには多くのメリットがあります。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">主要なOSのシステムフォント</h3>
+                <ul>
+                    <li><strong>Apple (macOS, iOS):</strong> San Francisco (SF)</li>
+                    <li><strong>Google (Android, ChromeOS):</strong> Roboto</li>
+                    <li><strong>Microsoft (Windows):</strong> Segoe UI</li>
+                </ul>
+                <p>CSSで<code>font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;</code>のように指定することで、各OSで最適なシステムフォントが自動的に選択されるように設定できます。</p>
+
+                <h3 class="mt-5">システムフォントを使うメリット</h3>
+                <ul>
+                    <li><strong>パフォーマンスの向上:</strong> Webフォントのように、外部からフォントファイルをダウンロードする必要がありません。これにより、ページの読み込み速度が向上し、特に通信環境が良くないユーザーにとって快適な体験を提供します。</li>
+                    <li><strong>優れた可読性:</strong> システムフォントは、そのOSのメーカー（Apple, Google, Microsoft）が、自社のデバイスで最も読みやすいように巨額の費用を投じて設計・テストしたものです。可読性はお墨付きです。</li>
+                    <li><strong>ネイティブ感:</strong> ユーザーが普段から見慣れているフォントで表示されるため、WebサイトやアプリがOSに溶け込み、ネイティブアプリのような自然な印象を与えます。</li>
+                </ul>
+
+                <h3 class="mt-5">Webフォントとの使い分け</h3>
+                <p>ブランドの個性を強く表現したい場合や、特定のデザインコンセプトを実現したい場合には、Webフォント（Google Fontsなど）の使用が効果的です。しかし、それは主に見出しやロゴタイプなど、限定的な箇所に適用するのが一般的です。</p>
+                <p>アプリの本文やUIの基本要素など、<strong>長文の可読性やパフォーマンスが重視される場面では、システムフォントが最も安全で確実な選択肢</strong>と言えるでしょう。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

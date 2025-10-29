@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>色のコントラストとアクセシビリティ - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">色のコントラストとアクセシビリティ</h1>
+                <p class="lead">色のコントラストとは、背景色と前景（主にテキスト）の明るさの差のことです。このコントラストが十分でないと、多くのユーザーにとってコンテンツが読みにくく、あるいは全く読めなくなってしまいます。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">なぜコントラストが重要なのか？</h3>
+                <p>全ての人が同じように色を見ているわけではありません。低コントラストのデザインは、特に以下のような人々に影響を与えます。</p>
+                <ul>
+                    <li><strong>視力の弱い人:</strong> 加齢などにより視力が低下している人々。</li>
+                    <li><strong>色覚多様性を持つ人々:</strong> 特定の色の組み合わせを区別するのが難しい人々。</li>
+                    <li><strong>一時的な状況による影響:</strong> 明るい日差しの下でスマートフォンを見ている場合や、スクリーンの品質が低い場合など、健常者であっても一時的にコントラストが低い状況に置かれることがあります。</li>
+                </ul>
+                <p>十分なコントラストを確保することは、これら全ての人々が情報にアクセスできるようにするための、Webアクセシビリティの基本的な要件です。</p>
+
+                <h3 class="mt-5">WCAGのコントラスト比基準</h3>
+                <p>Webのアクセシビリティに関する国際的なガイドラインであるWCAG (Web Content Accessibility Guidelines) は、コントラスト比に関する具体的な基準を定めています。</p>
+                <ul>
+                    <li><strong>レベル AA (最低基準):</strong>
+                        <ul>
+                            <li>通常のテキスト: <strong>4.5:1</strong> 以上</li>
+                            <li>大きなテキスト（18pt以上、または14pt以上で太字）: <strong>3:1</strong> 以上</li>
+                        </ul>
+                    </li>
+                    <li><strong>レベル AAA (より厳格な基準):</strong>
+                        <ul>
+                            <li>通常のテキスト: <strong>7:1</strong> 以上</li>
+                            <li>大きなテキスト: <strong>4.5:1</strong> 以上</li>
+                        </ul>
+                    </li>
+                </ul>
+                <p>デザインを行う際は、これらの基準を満たしているか、コントラストチェックツールを使って常に確認する習慣が重要です。これにより、より多くの人々にとって公平で使いやすい製品を作ることができます。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

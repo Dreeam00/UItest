@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>カードの影（Elevation） - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">カードの影 (Elevation)</h1>
+                <p class="lead">UIデザインにおける「影（Shadow）」は、単なる装飾ではありません。要素の階層やインタラクティブ性（操作可能かどうか）をユーザーに伝えるための重要な視覚的キューです。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">Elevationとは？</h3>
+                <p>マテリアルデザインなどで提唱されている概念で、UI要素がZ軸（奥行き）上のどの高さに配置されているかを影によって表現します。現実世界で、物体が光源に近いほど、その下に濃くはっきりとした影を落とすのと同じ原理です。</p>
+                <ul>
+                    <li><strong>高いElevation:</strong> より濃く、広がった影を持ちます。これは、その要素が他の要素よりも手前（ユーザーに近い位置）にあることを示します。ダイアログボックスやドロップダウンメニューなど、一時的に他の全ての要素より前面に出てくるものに使われます。</li>
+                    <li><strong>低いElevation:</strong> より薄く、小さな影を持ちます。これは、その要素がベースの平面からわずかに浮き上がっていることを示します。クリック可能なカードUIなどが典型例です。</li>
+                </ul>
+
+                <h3 class="mt-5">影がもたらす効果</h3>
+                <ul>
+                    <li><strong>アフォーダンスの提供:</strong> 影によって要素が浮き上がって見えると、ユーザーはそれが「押せる」「ドラッグできる」など、何らかの操作が可能な要素であると直感的に認識します（これをアフォーダンスと呼びます）。</li>
+                    <li><strong>視覚的な階層の構築:</strong> どの要素が他の要素より「上」にあるかが一目瞭然になり、UI全体の構造を理解しやすくなります。</li>
+                    <li><strong>焦点の誘導:</strong> 最も手前にある（影が濃い）要素に自然と注意が向くため、ユーザーの視線を重要な要素に誘導することができます。</li>
+                </ul>
+                <p>影を効果的に使うことで、平面的（フラット）なデザインに奥行きとインタラクティブ性の感覚を与え、よりリッチで直感的なユーザー体験を創り出すことができます。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

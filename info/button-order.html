@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ボタンの順序 - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">ボタンの順序: OK vs キャンセル</h1>
+                <p class="lead">ダイアログボックスなどで肯定的なアクション（OK, 保存, 削除）と否定的なアクション（キャンセル, 閉じる）を並べる際、どちらを右に置くべきか。これは、プラットフォームのガイドラインによって慣習が異なります。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">主要なプラットフォームの慣習</h3>
+                <ul>
+                    <li><strong>Windows:</strong> 肯定的なアクション（OK）を左側に配置するのが標準です。<code>[OK] [キャンセル]</code></li>
+                    <li><strong>macOS & iOS:</strong> 肯定的なアクション（OK）を右側に配置するのが標準です。<code>[キャンセル] [OK]</code></li>
+                    <li><strong>Android (Material Design):</strong> 肯定的なアクション（OK）を右側に配置するのが標準です。<code>[キャンセル] [OK]</code></li>
+                </ul>
+
+                <h3 class="mt-5">Webデザインにおける考え方</h3>
+                <p>WebサイトやWebアプリケーションの場合、特定のOSに縛られないため、どちらのスタイルを採用するかがしばしば議論になります。</p>
+                <p>現在の主流な考え方は、<strong>macOSやAndroidのスタイル、つまり肯定的なアクションを右側に配置する</strong>方法です。これには、以下のような理由があります。</p>
+                <ul>
+                    <li><strong>視線の流れ:</strong> 多くの文化で視線は左から右へと流れます。会話の流れと同じように、最後に結論（最も主要なアクション）が来る方が自然だと考えられています。</li>
+                    <li><strong>誤操作の防止:</strong> ユーザーに「本当にこの操作を実行しますか？」と一瞬考える時間を与え、最も危険または重要なアクションを最後に配置することで、誤クリックを防ぐ効果が期待できます。特に「削除」のような破壊的な操作ではこの考え方が重要です。</li>
+                    <li><strong>モバイルでの普及:</strong> スマートフォンの主要OSであるiOSとAndroidがこのスタイルを採用しているため、多くのユーザーが「肯定的なアクションが右」という配置に慣れ親しんでいます。</li>
+                </ul>
+                <p>どちらのスタイルにも一長一短はありますが、Webにおいては、ユーザーの思考の流れを妨げず、モバイルでの慣れも考慮した「肯定的なアクションを右に」という配置が、より安全で効果的な選択肢と見なされることが多くなっています。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

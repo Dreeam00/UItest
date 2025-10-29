@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>リンクとボタンの使い分け - UI/UXクイズ</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="card">
+            <div class="card-body p-lg-5">
+                <h1 class="card-title">リンクとボタンの使い分け</h1>
+                <p class="lead">見た目が似ていることもありますが、「リンク」と「ボタン」は意味的に異なる役割を持っており、正しく使い分けることが重要です。</p>
+
+                <hr class="my-4">
+
+                <h3 class="mt-5">基本的なルール</h3>
+                <p>最もシンプルな判断基準は、「どこに移動するか」と「何をするか」の違いです。</p>
+                <ul>
+                    <li>
+                        <strong>リンク (Link): ナビゲーションに使います。</strong>
+                        <p>ユーザーを別のページや、ページ内の別のセクションに移動させる場合に使用します。例えば、「ホームページへ」「前のページへ戻る」「記事の続きを読む」などが該当します。HTMLでは<code>&lt;a&gt;</code>タグで実装されます。</p>
+                    </li>
+                    <li>
+                        <strong>ボタン (Button): アクションに使います。</strong>
+                        <p>現在のページで何らかの処理を実行する場合に使用します。例えば、「フォームを送信する」「設定を保存する」「ファイルを削除する」「ダイアログを開く」などが該当します。HTMLでは<code>&lt;button&gt;</code>タグで実装されます。</p>
+                    </li>
+                </ul>
+
+                <h3 class="mt-5">なぜ使い分けが重要なのか？</h3>
+                <ul>
+                    <li><strong>ユーザーの期待:</strong> ユーザーは、青い下線のテキストを見れば「どこかに移動する」と期待し、立体的なボタンを見れば「何かが起こる」と期待します。この期待に沿うことで、直感的な操作が可能になります。</li>
+                    <li><strong>アクセシビリティ:</strong> スクリーンリーダーなどの支援技術は、<code>&lt;a&gt;</code>タグを「リンク」、<code>&lt;button&gt;</code>タグを「ボタン」として読み上げます。意味的に正しく使い分けることで、支援技術のユーザーもUIを正確に理解できます。</li>
+                    <li><strong>キーボード操作:</strong> 通常、リンクはEnterキーで、ボタンはEnterキーまたはSpaceキーでアクティブになります。この標準的な挙動を維持することも重要です。</li>
+                </ul>
+                <p>見た目をCSSで似せることは可能ですが、HTMLレベルで意味的に正しくマークアップすることが、全てのユーザーにとって使いやすいUIの基本となります。</p>
+
+                <div class="text-center mt-5">
+                    <a href="../index.html" class="btn btn-primary">クイズに戻る</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
